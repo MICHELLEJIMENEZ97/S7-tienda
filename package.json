@@ -1,0 +1,13 @@
+{
+  "name": "ventas-tienda-barrio",
+  "version": "1.0.0",
+  "description": "Registro de ventas por día e informe de productos vendidos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
+  }
+}

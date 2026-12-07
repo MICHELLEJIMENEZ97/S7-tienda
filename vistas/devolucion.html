@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Devolución o cambio</title>
+</head>
+<body>
+    <h1>Registrar devolución</h1>
+    <p>Para un cambio, registra primero la devolución y luego una venta nueva con el producto correcto.</p>
+    <form method="POST" action="/devolucion">
+        <p>Número de venta: <input type="number" name="id_venta" min="1"></p>
+        <p>Código del producto devuelto: <input type="text" name="codigo"></p>
+        <p>Cantidad devuelta: <input type="number" name="cantidad" min="1"></p>
+        <p>Motivo: <input type="text" name="motivo"></p>
+        <button type="submit">Guardar devolución</button>
+    </form>
+    <p><a href="index.html">Volver al menú</a></p>
+</body>
+</html>
